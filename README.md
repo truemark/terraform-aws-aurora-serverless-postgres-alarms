@@ -1,5 +1,18 @@
 # terraform-aws-aurora-serverless-postgres-alarms
 
+> [!WARNING]
+> **Deprecated.** This module no longer receives updates. Published versions stay
+> available, but new work should use
+> [rds-aurora-alarms](https://github.com/truemark/terraform-aws-modules/tree/main/modules/rds-aurora-alarms):
+>
+> ```hcl
+> source  = "truemark/modules/aws//modules/rds-aurora-alarms"
+> version = "~> 0.4"
+> ```
+>
+> It is not a drop-in replacement. It has different inputs and does not include
+> every Serverless v2 alarm defined here.
+
 This repo defines alarms specific to Postgresql on RDS Aurora Serverless v2.
 
 One parameter controls if notifications are forwarded upon breach: actions_enabled.
